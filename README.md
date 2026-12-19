@@ -17,32 +17,16 @@
 
 ### 🧑‍💻 About me
 
-- 💼 **Software Developer at InsightSilica Pvt. Ltd, Mumbai** (Apr 2026 – present): Python and ML software for the semiconductor industry
+- 💼 **Software Developer at InsightSilica Pvt. Ltd, Mumbai** (Apr 2026 – present): Python and ML software for data-heavy applications
 - 🤖 Building **RAG and LLM applications** with LangChain, FastAPI and vector databases
 - ⚙️ Earlier: **C/C++ on Linux** for algorithmic trading (Chanakya Tradevistas) and stock-exchange systems (NuSummit / NSEIT)
 - 🎓 MCA and B.Sc. IT, University of Mumbai
 - 🎯 Open to **AI/ML and LLM engineering** roles
 
-### 🔬 What I'm working on
+### 🔬 What I work on
 
-- Per-sensor **quadratic regression** for wafer temperature calibration (NumPy, Pandas)
-- **ML-based anomaly and outlier detection** to flag faulty sensors (~30% better monitoring and analysis efficiency)
-- **IDW spatial interpolation** for wafer heatmaps and uniformity metrics (%NU, σ/Mean)
-- Sensor data pipelines with firmware API integration (Python, PyQt, SQLAlchemy)
-
-### 🚀 Featured project: FabMind AI
-
-A RAG-based support copilot for semiconductor FOUP devices.
-
-| Metric | Result |
-|---|---|
-| Hallucination rate | **0%** (down from 6% in a basic RAG baseline) |
-| Answer accuracy | **98%** on a 49-question evaluation set |
-| Top-1 retrieval accuracy | **97%** |
-| p95 latency | **−19%** with relevance-score filtering |
-
-Chunking → embeddings → Pinecone → grounded LLM answers → FastAPI with login, chat memory and auto-escalation to support tickets.
-`Python` `LangChain` `FastAPI` `Pydantic` `Pinecone` `OpenAI API`
+- **Python & ML** for data-heavy applications: regression models, ML-based anomaly and outlier detection (~30% better monitoring and analysis efficiency), data pipelines and database-backed tools
+- **GenAI**: an internal RAG-based Q&A assistant built with LangChain, embeddings, Pinecone and a FastAPI backend
 
 ### 🛠️ Skills
 
@@ -96,4 +80,4 @@ Chunking → embeddings → Pinecone → grounded LLM answers → FastAPI with l
 
 ---
 
-<p align="center">💬 Happy to talk about RAG, agents, or turning sensor data into decisions: <b>anchallsm2000@gmail.com</b></p>
+<p align="center">💬 Happy to talk about RAG, agents, or turning data into decisions: <b>anchallsm2000@gmail.com</b></p>
